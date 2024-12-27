@@ -6,5 +6,5 @@ Acpla is aims to help students manage their coursework and mitigate mistakes in 
 Planner will allow students to plan their programmes to ensure compliance with course, school, faculty, major/minor, and degree compliance factors (i.e. GPA, student's school, past courses, conflicts, et. al.).
 ## PeerView | Ratings
 The rating system will allow students to provide feedback on courses, staff, progreammes, and other facets of the university. This will allow studnets to make better choices based upon nuanced infromation.
-# Calculators
+## Calculators
 The GPA and WAM calculators are simple features that will enable students to find the answers in a cohesive enviroment.
